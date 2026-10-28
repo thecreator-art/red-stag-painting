@@ -3,8 +3,8 @@ import type { Service, City, Project, FAQItem, PricingOption, ComparisonRow } fr
 // Tiny 10x6 neutral placeholder for blur-up loading on external images
 export const BLUR_PLACEHOLDER = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAGCAYAAAD68A/GAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMklEQVQImWP4z8DwHwMDA8N/BgYGBob/DAz/GRj+MzD8Z2D4z8Dwn4HhPwMDAwMDIwMAd3YJBkLshiMAAAAASUVORK5CYII=';
 
-export const PHONE_NUMBER = '(323) 555-0199';
-export const PHONE_HREF = 'tel:+13235550199';
+export const PHONE_NUMBER = '(323) 922-4235';
+export const PHONE_HREF = 'tel:+13239224235';
 export const EMAIL = 'info@redstagpainting.com';
 export const SITE_URL = 'https://redstagpainting.com';
 export const GHL_WEBHOOK_URL = 'https://placeholder-webhook.example.com/submit';
