@@ -9,8 +9,8 @@ function normalizeUrl(value: string | undefined, fallback: string): string {
   return trimmed.startsWith('http') ? trimmed : `https://${trimmed}`;
 }
 
-export const PHONE_NUMBER = '(626) 652-2303';
-export const PHONE_HREF = 'tel:+16266522303';
+export const PHONE_NUMBER = '(323) 922-4235';
+export const PHONE_HREF = 'tel:+13239224235';
 export const EMAIL = 'support@redstagcc.com';
 export const SITE_URL = normalizeUrl(
   process.env.NEXT_PUBLIC_SITE_URL ?? process.env.VERCEL_PROJECT_PRODUCTION_URL,
