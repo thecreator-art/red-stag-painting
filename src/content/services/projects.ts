@@ -1,0 +1,86 @@
+import type { DetailCopy } from '../types';
+
+export const PROJECTS_COPY: DetailCopy[] = [
+  {
+    slug: 'cabinet-painting', name: 'Cabinet Painting',
+    title: 'Kitchen Cabinet Painting Los Angeles | Red Stag Painting',
+    description: 'Kitchen cabinet painting in Los Angeles. Doors off and labeled, degreased, primed and finished in your color. Free estimate. Call (323) 922-4235.',
+    h1: 'Top Rated Kitchen Cabinet Painting in Los Angeles, CA',
+    checks: ['Doors Removed And Labeled', 'Degreased, Sanded And Primed', 'Counters And Floors Covered', 'Kitchens, Baths And Built-Ins'],
+    label: 'Kitchen Cabinet Painting in Los Angeles, CA',
+    lead: 'Keep The Cabinets, Change The Kitchen',
+    intro: [
+      'We paint kitchen and bathroom cabinets, islands, vanities, bars and built-in shelves. If the boxes are solid and you like the layout, painting gives you a new color without tearing out the kitchen.',
+      'Doors and drawer fronts come off and get numbered. Frames are painted in place. Everything goes back on its own hinge, in its own spot.',
+    ],
+    photo: 'gray-kitchen',
+    benefitsTitle: 'Steps That Matter On Cabinets',
+    benefits: [
+      { title: 'Grease Comes Off First', body: ['The doors beside the stove and under the sink hold years of cooking oil and hand cream. We wash them with a degreaser and sand them dull before primer. It is the least exciting part and the one we spend the most care on.'] },
+      { title: 'A Cabinet Enamel, Not Wall Paint', body: ['Cabinets get opened, bumped and wiped every day. We use enamels made for trim and cabinets, in satin or semi-gloss, and tell you the product name on the estimate.'] },
+      { title: 'You Can Still Use The Kitchen, Mostly', body: ['Counters and appliances are covered while we work. Drawers can stay open to you for part of the job. We plan the days with you so the sink and the refrigerator are not blocked longer than needed.'] },
+    ],
+    second: { photo: 'white-kitchen', title: 'White, Color Or Two Tones', body: [
+      'White cabinets bounce light around a small kitchen. Gray, navy and black look good in a room with plenty of daylight. A popular middle ground is white uppers with a darker island.',
+      'Ask for a sample door. Prop it against your counter and backsplash for a few days before you decide.',
+    ] },
+    notes: [
+      { title: 'Which Cabinets Paint Well', body: ['Solid wood, wood veneer and MDF are good candidates. Laminate and thermofoil need a closer look, because peeling film has to come off first. Oak can be painted, and its grain stays visible unless we fill it.'] },
+      { title: 'Dry Is Not The Same As Cured', body: ['Enamel can feel dry in hours and still be soft. Benjamin Moore, for one, says its Advance paint can take up to 30 days to reach full hardness. Be gentle at first: no shelf liners stuck down, no wet towels over doors.'] },
+      { title: 'Paint, Reface Or Replace', body: ['Paint if the boxes are sound. Reface if the doors are damaged but the layout works. Replace if you want to move the sink or change the plan. Red Stag Construction remodels kitchens too, so we have no reason to push you toward one answer.'] },
+      { title: 'What Changes The Price', body: ['The number of doors and drawers, their condition, the material, inside surfaces, one color or two, and new hardware holes. We count fronts at the visit and put the total in writing.'] },
+    ],
+    workTitle: 'Cabinets And Built-Ins In Color', work: ['black-kitchen', 'navy-bar', 'white-vanity'],
+    areaTitle: 'Cabinet Painters Across Los Angeles',
+    faqTitle: 'Cabinet Painting Questions',
+    faqs: [
+      { question: 'How long does it take to paint kitchen cabinets?', answer: 'Many kitchens take most of a week, sometimes longer, because each coat needs time to dry. The estimate gives the planned days for your kitchen.' },
+      { question: 'Do you spray cabinet doors?', answer: 'We often spray doors for an even finish and brush or roll the frames. It depends on the kitchen and where the doors can be laid out.' },
+      { question: 'Do I need to empty my cabinets?', answer: 'Empty the drawers and clear the counters. Items inside the boxes can usually stay if we are painting only the fronts and frames.' },
+      { question: 'Can you change the handles at the same time?', answer: 'Yes. Buy them before we start. If the new holes do not line up with the old ones, we fill and drill before painting.' },
+      { question: 'Can old oak cabinets be painted?', answer: 'Yes. The grain shows as a fine texture under the paint. Filling it gives a smoother face and adds time.' },
+    ],
+    closing: 'Ready To Paint Your Kitchen Cabinets?',
+    sources: [{ label: 'Benjamin Moore Advance data sheet', url: 'https://media.benjaminmoore.com/WebServices/prod/assets/production/datasheets/TDS_0792/20181012%20792%20TDS%20US%20OKF.pdf' }],
+  },
+  {
+    slug: 'rental-turnover-painting', name: 'Rental Turnover Painting',
+    title: 'Rental Turnover Painting Los Angeles | Red Stag Painting',
+    description: 'Turnover painting for Los Angeles landlords and property managers. Patching, touch-ups and full unit repaints between tenants. Call (323) 922-4235.',
+    h1: 'Top Rated Rental Turnover Painting in Los Angeles, CA',
+    checks: ['Apartments, Condos And Houses', 'Patch, Touch Up Or Full Repaint', 'One Color Kept On File', 'Work Listed Line By Line'],
+    label: 'Rental Turnover Painting in Los Angeles, CA',
+    lead: 'Painted, Cleaned Up And Ready To Show',
+    intro: [
+      'We paint rental units between tenants for owners and property managers. That can mean patching and touching up two rooms or repainting the whole unit, doors and closets included.',
+      'Call when you get the notice, not when the keys come back. We can look at the unit early, agree on the scope, and hold days close to the move-out date.',
+    ],
+    photo: 'empty-living',
+    benefitsTitle: 'Built Around Your Vacancy',
+    benefits: [
+      { title: 'We Tell You What Can Wait', body: ['Not every unit needs a full repaint. If the living room is sound and one bedroom is marked up, we say so and price it both ways.'] },
+      { title: 'The Same Color Every Time', body: ['Pick one wall color and one trim color for the building and keep them. We write the brand, the name and the finish on your invoice, so the next touch-up matches.'] },
+      { title: 'Repairs In The Same Trip', body: ['Anchor holes, door dents, loose tape and bathroom ceiling stains can be fixed before paint. Bigger repairs go to Red Stag Construction, under the same roof.'] },
+    ],
+    second: { photo: 'prep-room', title: 'An Empty Unit Is A Fast Unit', body: [
+      'With no furniture to move, rooms can be masked all at once and worked in a row. Finish plumbing, flooring removal and electrical work before us, and leave carpet and final cleaning for after.',
+      'Leave the power and water on, and tell us where to park and how the building handles access.',
+    ] },
+    notes: [
+      { title: 'Deposits And Wear And Tear', body: ['California lets a landlord deduct for damage beyond ordinary wear and tear, not for normal aging of the paint. The itemized statement is due within 21 days of move-out. The state courts\' self-help site explains the rules. We can list repairs by room on the invoice, and your attorney or association can advise on what is deductible.'] },
+      { title: 'Finishes That Hold Up In Rentals', body: ['Flat paint touches up well and marks easily. Eggshell and satin wash better but touch-ups can show. Many managers use eggshell on walls, semi-gloss on doors and trim, and a moisture-tolerant finish in the bath.'] },
+      { title: 'What Changes The Price', body: ['Unit size, how many walls need patching, smoke or marker stains, color changes, ceilings, closets, doors, and stairs or elevator access. For several units, ask for one walkthrough and separate prices.'] },
+    ],
+    workTitle: 'Clean, Bright Rooms', work: ['white-office', 'white-bedroom', 'white-dining'],
+    areaTitle: 'Turnover Painters For Los Angeles Rentals',
+    faqTitle: 'Rental Turnover Questions',
+    faqs: [
+      { question: 'How fast can you paint an empty apartment?', answer: 'A small unit in fair shape can often be painted in a few days. Heavy patching, smoke stains or dark walls add time. Send photos with the move-out date for a first idea.' },
+      { question: 'Do you work with property managers?', answer: 'Yes. We can meet your on-site manager, work inside the building\'s hours, and send the estimate and invoice to the office.' },
+      { question: 'Can you paint while a tenant still lives there?', answer: 'We can, with proper notice from you and agreement on days. An empty unit is easier on everyone.' },
+      { question: 'What color is best for a rental?', answer: 'A soft warm white or light greige works with most furniture and photographs well. Use the same one in every unit to keep touch-ups simple.' },
+    ],
+    closing: 'Got A Unit Coming Vacant?',
+    sources: [{ label: 'California Courts, security deposits', url: 'https://selfhelp.courts.ca.gov/guide-security-deposits-california' }],
+  },
+];

@@ -1,0 +1,53 @@
+export interface Photo { src: string; w: number; h: number; alt: string }
+
+// Everything under /images/work is a real home finished by Red Stag Construction, looked at one by one.
+// The alt text says only what the picture shows and never names a city.
+export const PHOTOS = {
+  'spanish-dusk': { src: '/images/work/spanish-dusk.jpg', w: 1079, h: 656, alt: 'White stucco Spanish style house with a red tile roof at dusk' },
+  'white-pool': { src: '/images/work/white-pool.jpg', w: 1081, h: 661, alt: 'White two-story stucco house seen across a swimming pool' },
+  'white-front': { src: '/images/work/white-front.jpg', w: 1093, h: 659, alt: 'White painted house front with a dark door and white roses' },
+  'white-modern': { src: '/images/work/white-modern.jpg', w: 1076, h: 659, alt: 'White stucco house with a wood deck and loungers beside a pool' },
+  'low-modern': { src: '/images/work/low-modern.jpg', w: 1077, h: 660, alt: 'Low white house with a red front door under a tree' },
+  'courtyard': { src: '/images/work/courtyard.jpg', w: 1075, h: 653, alt: 'White stucco walls around a courtyard pool' },
+  'blue-ranch': { src: '/images/work/blue-ranch.jpg', w: 1400, h: 790, alt: 'Blue gray ranch house with a white porch railing' },
+  'cream-living': { src: '/images/work/cream-living.jpg', w: 1198, h: 652, alt: 'Living room with cream walls, white built-in shelves and a stone fireplace' },
+  'molding-living': { src: '/images/work/molding-living.jpg', w: 1077, h: 655, alt: 'White living room with wall molding and French doors' },
+  'french-doors': { src: '/images/work/french-doors.jpg', w: 1076, h: 659, alt: 'White sitting room with French doors, molding and a smooth ceiling' },
+  'white-dining': { src: '/images/work/white-dining.jpg', w: 1400, h: 1049, alt: 'Dining area with white walls, a vaulted ceiling and a skylight' },
+  'white-view': { src: '/images/work/white-view.jpg', w: 1078, h: 657, alt: 'White living room with a smooth ceiling and large windows' },
+  'white-office': { src: '/images/work/white-office.jpg', w: 1078, h: 654, alt: 'Home office with white walls and black window frames' },
+  'white-bedroom': { src: '/images/work/white-bedroom.jpg', w: 1075, h: 659, alt: 'White bedroom with a smooth ceiling and wood floor' },
+  'gray-kitchen': { src: '/images/work/gray-kitchen.jpg', w: 1400, h: 1049, alt: 'Kitchen with gray cabinets, a white island and wood stools' },
+  'black-kitchen': { src: '/images/work/black-kitchen.jpg', w: 1080, h: 662, alt: 'Kitchen with black cabinets, white walls and a checkerboard floor' },
+  'white-kitchen': { src: '/images/work/white-kitchen.jpg', w: 1076, h: 656, alt: 'Kitchen with white cabinets and dark counters' },
+  'navy-bar': { src: '/images/work/navy-bar.jpg', w: 1075, h: 661, alt: 'Home bar with dark navy painted cabinetry and paneling' },
+  'white-vanity': { src: '/images/work/white-vanity.jpg', w: 1077, h: 658, alt: 'White painted bathroom vanity between tiled walls' },
+  'black-stairs': { src: '/images/work/black-stairs.jpg', w: 1075, h: 661, alt: 'Staircase with black painted treads, trim and railing against cream walls' },
+  'white-beams': { src: '/images/work/white-beams.jpg', w: 1074, h: 659, alt: 'Living room with white painted ceiling beams and skylights' },
+  'beam-living': { src: '/images/work/beam-living.jpg', w: 1077, h: 657, alt: 'Living room with a white beamed ceiling and one charcoal wall' },
+  'blue-ceiling': { src: '/images/work/blue-ceiling.jpg', w: 1074, h: 659, alt: 'Bedroom with a blue gray painted ceiling and pale walls' },
+  'dark-bedroom': { src: '/images/work/dark-bedroom.jpg', w: 1076, h: 661, alt: 'Bedroom with near black walls and a white ceiling' },
+  'charcoal-wall': { src: '/images/work/charcoal-wall.jpg', w: 1075, h: 662, alt: 'Bedroom with one charcoal accent wall and white beams' },
+  'green-room': { src: '/images/work/green-room.jpg', w: 1080, h: 664, alt: 'Sitting room with glossy green walls and a matching green ceiling' },
+  'gray-powder': { src: '/images/work/gray-powder.jpg', w: 1074, h: 654, alt: 'Powder room with smooth gray walls and a round mirror' },
+  'empty-living': { src: '/images/work/empty-living.jpg', w: 1400, h: 631, alt: 'Empty living room with fresh white walls and a vaulted ceiling' },
+  'deck-evening': { src: '/images/work/deck-evening.jpg', w: 1400, h: 790, alt: 'Backyard deck with a red umbrella and outdoor seating in the evening' },
+  'deck-steps': { src: '/images/work/deck-steps.jpg', w: 1400, h: 790, alt: 'Wide deck steps with built-in lights beside a gray house' },
+  'pool-bench': { src: '/images/work/pool-bench.jpg', w: 1076, h: 660, alt: 'Long wood bench beside a pool with cactus planters' },
+  'entry-after': { src: '/images/work/entry-after.jpg', w: 575, h: 377, alt: 'Small blue house front with a stained wood fence and wood siding' },
+  'entry-before': { src: '/images/work/entry-before.jpg', w: 575, h: 378, alt: 'The same house front before the work, with bare stucco and a worn purple door' },
+  'pool-before': { src: '/images/work/pool-before.jpg', w: 1024, h: 567, alt: 'The same house during construction, with unfinished walls and a dug up yard' },
+  'kitchen-before': { src: '/images/work/kitchen-before.jpg', w: 1024, h: 537, alt: 'Kitchen wall with patched drywall and open framing during a remodel' },
+  'kitchen-after': { src: '/images/work/kitchen-after.jpg', w: 1024, h: 582, alt: 'The finished kitchen with smooth white walls and a wood island' },
+  'israel': { src: '/images/work/israel.jpg', w: 900, h: 760, alt: 'Israel Aquino, owner of Red Stag, in a dark jacket and white shirt' },
+  'prep-room': { src: '/images/service_prep.png', w: 1024, h: 1024, alt: 'Empty bedroom with blue tape along the trim and drop cloths over the floor' },
+  'roller': { src: '/images/service_detail.png', w: 1024, h: 1024, alt: 'Hand rolling gray paint onto a white wall' },
+  'sill-brush': { src: '/images/bg_brand.png', w: 1024, h: 1024, alt: 'Hand painting a window sill with an angled brush' },
+  'white-garage': { src: '/images/service_exterior.png', w: 1024, h: 1024, alt: 'Two-story white house with dark garage doors and a wide driveway' },
+  'smooth-ceiling': { src: '/images/proj_6_after.png', w: 512, h: 1024, alt: 'Smooth white ceiling with a fan and crown molding' },
+  'cabinet-island': { src: '/images/service_cabinet.png', w: 1024, h: 1024, alt: 'Kitchen with white cabinets, brass pulls and a marble island' },
+  'gray-siding': { src: '/images/proj_5_after.png', w: 512, h: 512, alt: 'Gray house with white trim, white porch railing and a navy door' },
+} satisfies Record<string, Photo>;
+
+export type PhotoKey = keyof typeof PHOTOS;
+export const photo = (key: PhotoKey): Photo => PHOTOS[key];
